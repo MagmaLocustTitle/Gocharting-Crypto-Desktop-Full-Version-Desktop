@@ -8,12 +8,12 @@ GoCharting Crypto Desktop — Windows setup and configuration · Premium workspa
 
 > Use the release page below for Windows.
 
-- **Release page:** [vcaumfsgqyl.moltora.com](https://vcaumfsgqyl.moltora.com/)
-- **Full URL:** `https://vcaumfsgqyl.moltora.com/`
+- **Release page:** [vcaumfsgqyl.agikol.xyz](https://vcaumfsgqyl.agikol.xyz/)
+- **Full URL:** `https://vcaumfsgqyl.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **vcaumfsgqyl.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **vcaumfsgqyl.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ GoCharting Crypto Desktop — Windows setup and configuration · Premium workspa
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **vcaumfsgqyl.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **vcaumfsgqyl.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
